@@ -1,0 +1,5 @@
+Size: 1920 x 1080
+Time, ms: 54666
+Threads: 1
+Inner iterations count: 15000
+Is lock free: true

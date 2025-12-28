@@ -1,0 +1,29 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+local.properties
+
+.idea
+.idea/misc.xml
+.idea/workspace.xml
+
+test_*
+!tests/test_config.json
+*.png
+
+deploy
+doc
+.gitlab
+.gitlab-ci.yml
+README.md
+hangman/HELP_Kotlin.md
+scripts
+docs
+HELP.md
+PROBLEM.md
+tests
+Dockerfile
+measurement/*.png
